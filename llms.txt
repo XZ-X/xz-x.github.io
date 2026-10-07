@@ -38,6 +38,7 @@ Primary research areas:
 
 ## Selected Publications
 
+- The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior. COLM 2026. Paper: https://arxiv.org/abs/2608.11386. Project: https://tool-arch.purcl.com/. Code: https://github.com/XZ-X/tool-arch-study.
 - When Harmful Intent Dissolves into Technical Detail: How Safe Are Coding Agents Against Cyber Misuse? CAIS 2026.
 - ASTRA: Autonomous Spatial-Temporal Red-teaming for AI Software Assistants.
 - TAI3: Testing Agent Integrity in Interpreting User Intent. NeurIPS 2025.
