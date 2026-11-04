@@ -13,9 +13,32 @@ software engineering.
 ## Profile Summary
 
 Xiangzhe (Alex) Xu is a Computer Science Ph.D. student at Purdue University
-advised by Prof. Xiangyu Zhang. His research develops systematic principles for
-building reliable agentic systems on top of AI models. He calls this direction
-intelligence engineering.
+advised by Prof. Xiangyu Zhang. His research helps developers build reliable and
+efficient agentic systems for real-world applications. He calls this direction
+intelligence engineering: extending software engineering from building reliable
+software on top of hardware to building reliable agentic systems on top of AI models.
+
+His research uncovers behavioral gaps through dynamic evaluation (TAI3, ASTRA,
+HarmfulIntent, and ToolInterface). These findings inform principles for agentic
+system design (Artic and RepoAudit) and data synthesis (ProSec, GenNm, and DiEmph).
+
+He has worked with agent builders at Microsoft, OpenHands, and Amazon, as well as
+teams behind Alexa+ and startups building AI agents.
+
+Research links:
+
+- TAI3: https://arxiv.org/abs/2506.07524
+- ASTRA: https://arxiv.org/abs/2508.03936
+- HarmfulIntent (CAIS 2026): https://dl.acm.org/doi/10.1145/3786335.3813176
+- ToolInterface (COLM 2026): https://arxiv.org/abs/2608.11386
+- Microsoft collaboration: https://tool-arch.purcl.com/
+- Artic: https://arxiv.org/abs/2608.21341
+- RepoAudit: https://arxiv.org/pdf/2501.18160
+- ProSec: https://arxiv.org/pdf/2411.12882
+- GenNm: https://arxiv.org/abs/2306.02546
+- DiEmph: https://dl.acm.org/doi/pdf/10.1145/3597926.3598121
+- OpenHands contribution: https://github.com/OpenHands/benchmarks/pull/361
+- Amazon Nova AI Challenge: https://www.amazon.science/nova-ai-challenge/pushing-the-boundaries-of-secure-ai-winners-of-the-amazon-nova-ai-challenge
 
 Primary research areas:
 
@@ -25,7 +48,6 @@ Primary research areas:
 - code language models
 - AI security and red-teaming
 - program analysis and binary analysis
-- mechanistic explainability of AI agents
 
 ## Main Page Sections
 
