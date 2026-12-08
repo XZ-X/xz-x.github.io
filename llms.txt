@@ -54,7 +54,7 @@ Primary research areas:
 - News: recent paper acceptances, the 2026 Maurice H. Halstead Memorial Award, Amazon Nova AI Challenge updates, and Microsoft Research internship notes.
 - Selected Publications: selected papers with venue labels and direct PDF/report links.
 - Experience: research and internship history.
-- Awards: Maurice H. Halstead Memorial Award (Purdue University, 2026), Amazon Nova AI Challenge, Alexa+ bug bounty, Amazon Trusted AI Challenge, and DEFCON AutoDriving CTF.
+- Awards: Judges’ Star Award (4th Annual Open Scientific Intelligence Hackathon, 2026; https://luma.com/ku88xh92), Maurice H. Halstead Memorial Award (Purdue University, 2026), Amazon Nova AI Challenge, Alexa+ bug bounty, Amazon Trusted AI Challenge, and DEFCON AutoDriving CTF.
 - Invited Talks & Lectures: recent talks at Columbia University, UMass Amherst, Amazon, Purdue, Microsoft, Meta, RIT, and TrustNLP. Latest entry: Building Reliable Agentic Systems in Open-Ended Environments, Dec 2026, Columbia University; Nov 2026, UMass Amherst.
 - Services: reviewer and program committee service (including LLM4Code @ ICSE 2027, SANER 2027 Agentic AI4SE Track, and AGENT @ ICSE 2027), sub-reviewer and artifact evaluation service, and K–12 outreach: Encounter Coding Agents (3 sessions) and Secure Coding Agents (1 session).
 
